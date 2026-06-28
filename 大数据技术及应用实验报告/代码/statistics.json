@@ -1,0 +1,9 @@
+{
+  "total_samples": 10002,
+  "positive_samples": 3186,
+  "negative_samples": 6816,
+  "avg_text_length": 28.620875824835032,
+  "std_text_length": 25.544623374292335,
+  "train_samples": 8001,
+  "test_samples": 2001
+}
